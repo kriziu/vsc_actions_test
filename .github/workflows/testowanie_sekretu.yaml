@@ -28,3 +28,4 @@ jobs:
           gpg --quiet --batch --yes --decrypt --passphrase="${{ secrets.HASLO_GPG1 }}" --output $HOME/secrets/sekret.json sekret.json.gpg
 
       - name: Podgląd pliku odszyfrowanego
+        run: cat $HOME/secrets/sekret.json
